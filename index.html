@@ -13,11 +13,33 @@
             <h1>Tic Tac Toe</h1>
             <p>
                 Player 1: <span class="badge">X</span> | Player 2: <span class="badge badge-o">O</span>
+            </p>
         </header>
         <main class="main">
+            <div class="mode-switch">
+                <button class="mode-btn active" id="pvpBtn">2 Players</button>
+                <button class="mode-btn" id="aiBtn">vs Computer</button>
+            </div>
+            <div class="scoreboard">
+                <div class="score-box">
+                    <span class="score-label">X</span>
+                    <span class="score-value" id="scoreX">0</span>
+                </div>
+                <div class="score-box">
+                    <span class="score-label">Draws</span>
+                    <span class="score-value" id="scoreDraw">0</span>
+                </div>
+                <div class="score-box">
+                    <span class="score-label">O</span>
+                    <span class="score-value" id="scoreO">0</span>
+                </div>
+            </div>
             <div class="status-bar">
                 <span class="status-text" id="statusText">Player 1 (X) turn</span>
-                <button class="reset-btn" id="resetBtn">Reset</button>
+                <div class="status-actions">
+                    <button class="reset-btn" id="resetBtn">Reset</button>
+                    <button class="reset-btn" id="resetScoreBtn">Reset Score</button>
+                </div>
             </div>
             <div class="board">
                 <button class="cell" data-index="0"></button>
